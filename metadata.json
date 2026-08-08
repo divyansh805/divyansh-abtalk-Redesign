@@ -1,0 +1,6 @@
+{
+  "name": "ABTalks - 60-Day Coding Challenge",
+  "description": "The 60-day coding challenge for student builders to build consistency, ship real projects, and prove their work publicly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
